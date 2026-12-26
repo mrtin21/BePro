@@ -19,7 +19,7 @@ DUOC = ['app.py', 'bepro.py', 'icons.py', 'requirements-win.txt', 'requirements-
         'tools/dong_goi.py', 'tools/dong_goi_mac.py', 'tools/dong_goi_ma_nguon_mac.py', 'tools/tao_goi_nvidia.py',
         'tools/tao_huong_dan.py', 'tools/tao_ngon_ngu.py', 'tools/xuat_github.py']
 BO = {'__pycache__', '_old_retouch.py'}
-GIU = {'.git', 'README.md', 'LICENSE', '.gitignore', 'models', 'tools'}      # file riêng của kho, không xoá
+GIU = {'.git', 'README.md', 'LICENSE', '.gitignore', '.gitattributes', 'models', 'tools'}      # file riêng của kho, không xoá
 
 
 def copy(rel):
