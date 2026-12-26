@@ -1,0 +1,10 @@
+# mô hình AI tải ở trang Releases / AI models come from Releases
+models/*
+!models/licenses/
+!models/README.md
+ffmpeg/
+.venv/
+__pycache__/
+*.pyc
+beme_config.json
+*_log.txt

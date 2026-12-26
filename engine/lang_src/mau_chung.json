@@ -1,0 +1,12 @@
+[
+["^Đang dò ảnh (\\d+)/(\\d+)$", ["Tracking photo \\1/\\2","正在跟踪照片 \\1/\\2","写真を追跡中 \\1/\\2","사진 추적 중 \\1/\\2","กำลังติดตามภาพ \\1/\\2","Melacak foto \\1/\\2","Siguiendo foto \\1/\\2","Suivi de la photo \\1/\\2","Verfolge Foto \\1/\\2"]],
+["^Đang nhận diện con vật (\\d+)/(\\d+)$", ["Detecting the animal \\1/\\2","正在识别动物 \\1/\\2","動物を検出中 \\1/\\2","동물 인식 중 \\1/\\2","กำลังตรวจจับสัตว์ \\1/\\2","Mendeteksi hewan \\1/\\2","Detectando el animal \\1/\\2","Détection de l'animal \\1/\\2","Erkenne Tier \\1/\\2"]],
+["^Đang tìm mắt chim (\\d+)/(\\d+)$", ["Finding the bird's eye \\1/\\2","正在寻找鸟的眼睛 \\1/\\2","鳥の目を探索中 \\1/\\2","새의 눈 찾는 중 \\1/\\2","กำลังหาตานก \\1/\\2","Mencari mata burung \\1/\\2","Buscando el ojo del ave \\1/\\2","Recherche de l'œil de l'oiseau \\1/\\2","Suche Vogelauge \\1/\\2"]],
+["^Đang tự tìm mắt ở ảnh đầu…$", ["Finding the eye in the first photo…","正在第一张照片中寻找眼睛…","最初の写真で目を探索中…","첫 사진에서 눈 찾는 중…","กำลังหาตาในภาพแรก…","Mencari mata di foto pertama…","Buscando el ojo en la primera foto…","Recherche de l'œil sur la première photo…","Suche Auge im ersten Foto…"]],
+["^Đang dò mắt qua cả loạt…$", ["Tracking the eye through the series…","正在整组中跟踪眼睛…","全体で目を追跡中…","전체 사진에서 눈 추적 중…","กำลังติดตามตาทั้งชุด…","Melacak mata di seluruh rangkaian…","Siguiendo el ojo en toda la serie…","Suivi de l'œil dans toute la série…","Verfolge Auge durch die Serie…"]],
+["^Đang xuất ảnh (\\d+)/(\\d+): (.*)$", ["Exporting photo \\1/\\2: \\3","正在导出照片 \\1/\\2：\\3","写真を書き出し中 \\1/\\2：\\3","사진 내보내는 중 \\1/\\2: \\3","กำลังส่งออกภาพ \\1/\\2: \\3","Mengekspor foto \\1/\\2: \\3","Exportando foto \\1/\\2: \\3","Export de la photo \\1/\\2 : \\3","Exportiere Foto \\1/\\2: \\3"]],
+["^Đang dựng video (.*)$", ["Building video \\1","正在生成视频 \\1","動画を作成中 \\1","동영상 만드는 중 \\1","กำลังสร้างวิดีโอ \\1","Membuat video \\1","Creando vídeo \\1","Création de la vidéo \\1","Erstelle Video \\1"]],
+["^(\\d+) ảnh / giây \\(đề xuất\\)$", ["\\1 frames / second (suggested)","每秒 \\1 张（建议）","毎秒 \\1 枚（推奨）","초당 \\1장 (권장)","\\1 ภาพ / วินาที (แนะนำ)","\\1 bingkai / detik (saran)","\\1 fotogramas / segundo (sugerido)","\\1 images / seconde (suggéré)","\\1 Bilder / Sekunde (empfohlen)"]],
+["^(\\d+) ảnh / giây$", ["\\1 frames / second","每秒 \\1 张","毎秒 \\1 枚","초당 \\1장","\\1 ภาพ / วินาที","\\1 bingkai / detik","\\1 fotogramas / segundo","\\1 images / seconde","\\1 Bilder / Sekunde"]],
+["^Tiếng màn trập (\\d+)$", ["Shutter sound \\1","快门声 \\1","シャッター音 \\1","셔터 소리 \\1","เสียงชัตเตอร์ \\1","Suara rana \\1","Sonido de obturador \\1","Son d'obturateur \\1","Auslöseton \\1"]]
+]

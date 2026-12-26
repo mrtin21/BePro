@@ -1,0 +1,16 @@
+[
+["Định dạng: ","Format: ","格式：","形式：","형식: ","รูปแบบ: ","Format: ","Formato: ","Format : ","Format: "],
+["Cỡ: ","Size: ","尺寸：","サイズ：","크기: ","ขนาด: ","Ukuran: ","Tamaño: ","Taille : ","Größe: "],
+["Giảm nhiễu nhẹ","Light denoise","轻度降噪","ノイズ除去（弱）","노이즈 제거 약하게","ลดนอยส์เบา","Kurangi noise ringan","Reducción de ruido suave","Débruitage léger","Leichtes Entrauschen"],
+["Giảm nhiễu vừa","Medium denoise","中度降噪","ノイズ除去（中）","노이즈 제거 중간","ลดนอยส์กลาง","Kurangi noise sedang","Reducción de ruido media","Débruitage moyen","Mittleres Entrauschen"],
+["Giảm nhiễu mạnh","Strong denoise","强力降噪","ノイズ除去（強）","노이즈 제거 강하게","ลดนอยส์แรง","Kurangi noise kuat","Reducción de ruido fuerte","Débruitage fort","Starkes Entrauschen"],
+["Sáng hơn","Brighter","更亮","明るく","더 밝게","สว่างขึ้น","Lebih terang","Más brillo","Plus lumineux","Heller"],
+["Tối hơn","Darker","更暗","暗く","더 어둡게","มืดลง","Lebih gelap","Más oscuro","Plus sombre","Dunkler"],
+["Màu tươi hơn","More vivid colors","色彩更鲜艳","色を鮮やかに","색 더 선명하게","สีสดขึ้น","Warna lebih cerah","Colores más vivos","Couleurs plus vives","Kräftigere Farben"],
+["Màu nhạt hơn","Softer colors","色彩更淡","色を控えめに","색 더 연하게","สีอ่อนลง","Warna lebih lembut","Colores más suaves","Couleurs plus douces","Sanftere Farben"],
+["Đen trắng","Black and white","黑白","モノクロ","흑백","ขาวดำ","Hitam putih","Blanco y negro","Noir et blanc","Schwarzweiß"],
+["4K (3840 ngang)","4K (3840 wide)","4K（宽 3840）","4K（横 3840）","4K (가로 3840)","4K (กว้าง 3840)","4K (lebar 3840)","4K (3840 de ancho)","4K (3840 de large)","4K (3840 breit)"],
+["Full HD (1920 ngang)","Full HD (1920 wide)","Full HD（宽 1920）","Full HD（横 1920）","Full HD (가로 1920)","Full HD (กว้าง 1920)","Full HD (lebar 1920)","Full HD (1920 de ancho)","Full HD (1920 de large)","Full HD (1920 breit)"],
+["HD (1280 ngang)","HD (1280 wide)","HD（宽 1280）","HD（横 1280）","HD (가로 1280)","HD (กว้าง 1280)","HD (lebar 1280)","HD (1280 de ancho)","HD (1280 de large)","HD (1280 breit)"],
+["WebM (VP9) · cho web","WebM (VP9) · for the web","WebM（VP9）· 适合网页","WebM（VP9）· Web 用","WebM (VP9) · 웹용","WebM (VP9) · สำหรับเว็บ","WebM (VP9) · untuk web","WebM (VP9) · para web","WebM (VP9) · pour le web","WebM (VP9) · fürs Web"]
+]

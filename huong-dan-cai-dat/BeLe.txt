@@ -1,0 +1,85 @@
+﻿BeLe {VER} · ảnh phong cảnh: cứu sáng, trời, khử nhiễu, HDR, cân chân trời
+Thuộc bộ BePro · phát triển bởi Lưu Thành Đạt · luuthanhdat.org
+Chạy hoàn toàn trên máy, không cần mạng, không gửi ảnh / video ra ngoài. Không ghi đè file gốc.
+================================================================================
+
+HƯỚNG DẪN CÀI ĐẶT
+
+A. WINDOWS
+--------------------------------------------------------------------------------
+Máy cần: Windows 10 hoặc 11, 64-bit · RAM từ 8 GB (khuyên 16 GB) · trống 600 MB ổ đĩa.
+Có card đồ hoạ (NVIDIA, AMD hay Intel đều được) thì AI chạy nhanh hơn nhiều; không có vẫn chạy.
+
+1. Tải file BeLe_v{VER}_Windows.zip.
+2. Chuột phải vào file zip > "Extract All…" (Giải nén tất cả) > chọn chỗ để, ví dụ D:\BeLe.
+   Đừng mở thẳng trong file zip, phần mềm sẽ thiếu tệp.
+3. Mở thư mục vừa giải nén, chạy BeLe.exe. Lần đầu mở có thể mất 10–20 giây.
+4. Nếu hiện "Windows đã bảo vệ máy tính của bạn": bấm "Thông tin thêm" > "Vẫn chạy".
+   (Phần mềm miễn phí, chưa mua chữ ký số của Microsoft nên Windows hỏi lại.)
+5. Tạo biểu tượng ngoài màn hình: chuột phải BeLe.exe > "Gửi tới" > "Màn hình nền (tạo lối tắt)".
+   Windows 11: chuột phải > "Hiển thị thêm tùy chọn" > "Gửi tới".
+Gỡ cài đặt: xoá thư mục BeLe. Cài đặt riêng nằm trong thư mục đó và %LOCALAPPDATA%\BePro.
+
+B. macOS (MacBook, iMac, Mac mini)
+--------------------------------------------------------------------------------
+Máy cần: macOS 12 Monterey trở lên · chip Apple (M1, M2, M3, M4) hoặc Intel · RAM từ 8 GB · trống 600 MB.
+Trên chip Apple, AI chạy bằng CoreML (nhanh); máy Intel chạy bằng CPU (chậm hơn).
+
+1. Tải file BeLe_v{VER}_macOS.dmg, bấm đúp để mở.
+2. Kéo biểu tượng BeLe vào thư mục Applications (Ứng dụng) ngay bên cạnh trong cửa sổ đó.
+3. Lần đầu mở: vào Applications, CHUỘT PHẢI (hoặc giữ Control + bấm) vào BeLe > "Mở" (Open) > "Mở".
+   macOS hỏi vì phần mềm miễn phí chưa đăng ký với Apple. Từ lần sau bấm đúp bình thường.
+4. Nếu macOS báo "BeLe bị hỏng / không mở được" hoặc không có nút Mở:
+   Cài đặt hệ thống (System Settings) > Quyền riêng tư & Bảo mật (Privacy & Security) > kéo xuống,
+   bấm "Vẫn mở" (Open Anyway) cạnh dòng BeLe, rồi nhập mật khẩu máy.
+   Cách khác: mở Terminal, gõ đúng dòng dưới rồi Enter:
+       xattr -dr com.apple.quarantine /Applications/BeLe.app
+5. Khi phần mềm hỏi quyền truy cập thư mục (Ảnh, Tài liệu, ổ ngoài): bấm "Cho phép" (OK) để mở được ảnh.
+6. Giữ trên Dock: lúc đang mở, chuột phải biểu tượng trên Dock > Tuỳ chọn > "Giữ trên Dock".
+Gỡ cài đặt: kéo BeLe từ Applications vào Thùng rác. Cài đặt riêng nằm ở
+~/Library/Application Support/BePro (xoá nếu muốn sạch hẳn).
+Cách 2 (bản chạy từ mã nguồn, khi chưa có file .dmg): giải nén BePro_v{VER}_macOS_ma-nguon.zip,
+mở thư mục mac, chuột phải "Cai dat BePro.command" > Mở > Mở. Cần cài Python 3.12 (python.org) và có mạng
+một lần để tải thư viện; xong sẽ có đủ 6 app trong ~/Applications. Không xoá thư mục mã nguồn sau khi cài.
+
+C. CÁCH DÙNG NHANH
+--------------------------------------------------------------------------------
+1. Thả ảnh hoặc thư mục ảnh vào cửa sổ.
+2. Bấm ✦ Tự động hoặc kéo các thanh Sáng, Trời, Chi tiết; ghép HDR khi có loạt ảnh bù trừ sáng.
+3. Xuất: ảnh nằm trong thư mục con "BeLe" cạnh ảnh gốc.
+Đổi ngôn ngữ: ô 🌐 ở góc trên trang chào (10 thứ tiếng). Phần mềm tự mở lại sau khi đổi.
+
+D. LỖI THƯỜNG GẶP
+--------------------------------------------------------------------------------
+- Mở lâu lần đầu: bình thường (nạp mô hình AI). Lần sau nhanh hơn.
+- Máy yếu, chạy chậm: Cài đặt (bánh răng) > Hiệu năng > "Máy yếu (nhẹ, nhanh)". Ảnh xuất vẫn đủ độ phân giải.
+- Không đọc được file RAW đời mới: cài Adobe DNG Converter (miễn phí), phần mềm tự dùng để đọc.
+- Góp ý / báo lỗi: thanhdatluu@gmail.com (gửi kèm ảnh chụp màn hình lỗi nếu có).
+
+
+================================================================================
+BeLe {VER} · landscape photos: light recovery, sky, denoise, HDR, horizon · INSTALLATION GUIDE (English)
+Part of BePro · developed by Lưu Thành Đạt · luuthanhdat.org
+Runs fully offline; photos and videos never leave your computer. Originals are never overwritten.
+
+WINDOWS (10 / 11, 64-bit, 8 GB RAM or more, 600 MB free)
+1. Download BeLe_v{VER}_Windows.zip, right-click > "Extract All…", e.g. to D:\BeLe.
+2. Run BeLe.exe from the extracted folder (first start may take 10–20 s).
+3. If "Windows protected your PC" appears: click "More info" > "Run anyway".
+4. Desktop shortcut: right-click BeLe.exe > Send to > Desktop (create shortcut).
+Uninstall: delete the BeLe folder (settings: that folder and %LOCALAPPDATA%\BePro).
+
+macOS (12 Monterey or later, Apple Silicon or Intel, 8 GB RAM or more, 600 MB free)
+1. Download BeLe_v{VER}_macOS.dmg, double-click it, drag BeLe into Applications.
+2. First launch: in Applications, right-click (Control-click) BeLe > Open > Open.
+3. If macOS says the app is damaged or can't be opened: System Settings > Privacy & Security >
+   "Open Anyway" next to BeLe; or run in Terminal:  xattr -dr com.apple.quarantine /Applications/BeLe.app
+4. Allow folder access (Photos, Documents, external drives) when asked.
+Uninstall: drag BeLe from Applications to the Trash (settings: ~/Library/Application Support/BePro).
+
+QUICK START
+1. Drop photos or a folder into the window.
+2. Click ✦ Auto or use the Light, Sky, Detail sliders; merge HDR from a bracketed set.
+3. Export: photos go to the "BeLe" subfolder next to the originals.
+Language: the 🌐 box at the top of the welcome page (10 languages); the app restarts after switching.
+Feedback / bug reports: thanhdatluu@gmail.com

@@ -1,0 +1,303 @@
+BePro (BeSe, BeMe, BeWe, BeLe, BeVe) · NHẬT KÝ PHIÊN BẢN · phát triển bởi Lưu Thành Đạt
+
+1.9.3 · 26/12/2026
+  BeVe, trò chuyện và tự làm
+  - Ô "Gõ yêu cầu" thành khung trò chuyện: nói câu tự do (Enter để gửi), BeVe đọc hiểu, báo lại kế hoạch rồi tự
+    làm lần lượt; xong hiện tên file, bấm vào mở thư mục chứa nó
+  - Đọc hiểu bằng mô hình ngôn ngữ mã nguồn mở chạy trên máy qua Ollama (tự chọn Qwen2.5 / Llama 3 / Gemma có sẵn),
+    hiểu nhiều thứ tiếng, trả lời câu hỏi về danh sách video, nói thật việc BeVe chưa làm được. Chỉ gửi câu chữ và
+    tên / độ dài video tới Ollama trên máy, không gửi hình. Máy không có Ollama: hiểu theo từ khoá như cũ
+  - Mới: GHÉP nhiều video thành 1 ("ghép 6 video này thành 1", "nối video 3, 1, 2", "gộp hết theo giờ quay"):
+    nối thẳng hoặc hoà tan (chuyển cảnh mờ); video khác cỡ / khác fps / không có tiếng vẫn ghép được (thu vừa khung,
+    viền đen, không méo; đoạn không tiếng được lấp im lặng). Ghép xong làm tiếp được: "rồi xuất dọc tiktok, tắt tiếng"
+  - Chọn video bằng lời: "video 2", "video 1-4", "tất cả", "mấy video này"
+
+1.9.2 · 26/12/2026
+  BeWe
+  - Hộp báo "Đã tạo xong video" có thêm nút "📂 Mở thư mục chứa video" cạnh nút Mở video: mở thư mục BeWe và chọn
+    sẵn file vừa xuất
+
+1.9.1 · 26/12/2026
+  BeWe, bù viền khi con vật sát mép ảnh
+  - Lỗi: con chim bay sát mép ảnh gốc (thieu Video 21, ảnh 9-18) thì khung dừng ở mép, chim dồn hẳn về một phía
+    (lệch tới 38%); không zoom thêm được vì đã ở mức phóng to tối đa trước khi mờ
+  - Mới: khung được ra ngoài mép ảnh tối đa 30% bề ngang khung, phần ngoài lấp bằng ảnh soi gương qua mép (đã xoá
+    con vật để không hiện con thứ hai) làm mờ dần như phông nền; chỗ nối chuyển mềm. Ô "Bù viền khi con vật sát mép
+    ảnh" trong khung xem trước (mặc định bật), lưu riêng từng video, dựng đúng như xem trước
+  - Đo 16 video: lệch lớn nhất ở các video chim sát mép giảm mạnh (42% -> 8-10%, 39% -> 8%); Video 21 mấy giây đầu
+    38% -> dưới 10%
+
+1.9.0 · 26/12/2026
+  BeWe, canh khung theo điểm chấm
+  - Lỗi 1.8.9: chấm mắt con chim thật nhưng khung canh vào cái bóng dưới nước (khung con vật máy nhận là cái bóng,
+    1.8.9 lại canh giữa thân). Sửa: điểm khách chấm không nằm trong con nào máy thấy -> đặt khung con vật quanh
+    điểm chấm; ảnh nào mắt nằm ngoài khung con vật (máy bám nhầm) -> bỏ khung đó, canh mắt
+  - Video có điểm chấm: canh MẮT cả video (chấm là muốn mắt vào giữa). Thử thư mục thieu Video 12: mắt ở ảnh chấm
+    lệch 0,6-2% (trước ~30%)
+  - Ảnh mất dấu mắt (mắt chỉ là nội suy): canh theo thân con vật máy thấy, chuyển dần ở 1-2 ảnh cạnh -> hết cảnh
+    chim trôi khỏi giữa khung ở đoạn mất dấu. 16 video không chấm: thân lệch tâm giảm ở 15/16, giật tương đương
+
+1.8.9 · 26/12/2026
+  BeWe
+  - Thanh chặn đầu / cuối có 2 tay nắm vuông kéo được (vừa kéo vừa hiện đúng ảnh ở mốc), thẳng hàng với thanh chạy;
+    bấm chỗ khác trên thanh để nhảy tới ảnh đó. Khung xem: ảnh bị chặn phủ tối + gạch chéo "bị chặn, không xuất";
+    ảnh đúng mốc có nhãn "⟦ Đầu video" / "Cuối video ⟧". Vẫn giữ 2 nút đặt mốc
+  - Canh khung: con vật nhỏ trong khung (< 20%) canh GIỮA CON VẬT thay vì mắt; con vật to (> 45%) canh mắt;
+    ở giữa pha dần. Con vật to hơn nửa khung: dời tâm vừa đủ để cả con nằm trong khung (cò đứng gần trước bị cắt
+    nửa thân: lệch 52% -> 6%). Giật khung giảm ở 14/16 video đo thử (thư mục thieu + jpg là video)
+  - Sửa thông báo "phải zoom vào tới 108%" hiện ở mọi video: giờ chỉ báo khi thật sự zoom vì con vật sát mép
+
+1.8.8 · 26/12/2026
+  BeWe
+  - Cửa sổ duyệt: ảnh nhỏ ở đầu mỗi dòng video (ảnh giữa chuỗi; dò xong đổi thành đúng khung cắt) để biết video nào
+    là cảnh nào. Bấm ảnh nhỏ cũng mở video đó
+  - Bộ nhớ nạp ảnh (engine/bo_nho.py): lưu giờ chụp, tiêu cự, độ nét, khung con vật, kết quả tìm mắt, ảnh nhỏ danh
+    sách và ảnh xem trước 1400 (proxy JPG) vào %LOCALAPPDATA%\BePro\bewe_nho, không ghi cạnh ảnh gốc. Mở lại cùng
+    thư mục: ảnh không đổi (cùng dung lượng + giờ sửa) lấy kết quả cũ, ảnh mới / đã sửa mới dò lại
+
+1.8.7 · 26/12/2026
+  BeWe, tách đoạn chụp liên tục
+  - Tách đoạn khi đổi tiêu cự (zoom ống kính giữa loạt) và khi nhả nút chụp quá ~10 nhịp chụp (30 ảnh/s: 0,8 giây;
+    trước đây tối thiểu 1,5 giây). Lỗi cũ: thư mục "thieu" Video 1 gộp 3 cảnh (200 mm, cảnh khác, 600 mm) -> khoá mắt
+    nối qua chỗ đổi cảnh ra khung trời trống, bám nhầm con khác
+  - Kết quả: "thieu" vẫn 27 video, 1.589 -> 1.313 ảnh dùng được; "jpg là video" 14 -> 13 video. Ảnh bớt đi là các
+    mẩu < 24 ảnh bị tách ra ở chỗ đổi cảnh (muốn gộp lại: đặt "nghỉ quá … giây" lớn hơn)
+
+1.8.6 · 26/12/2026
+  BeWe
+  - Bỏ đoạn dừng hình thừa: trước đây ảnh đầu giữ thêm 1 giây, ảnh cuối giữ thêm 1,5 giây. Nay video chạy ngay từ
+    ảnh đầu và hết đúng ở ảnh cuối (Video 1, 46 ảnh ở 12 ảnh/giây: 6,3 giây -> 3,8 giây)
+
+1.8.5 · 26/12/2026
+  BeWe
+  - SỬA LỖI: chấm mắt ở ảnh có con vật sát mép làm bước tìm con ngươi hỏng ("negative dimensions") -> dò lại
+    không cập nhật khung (mắt không vào giữa) và dựng video không ra file. Nay điểm đoán ra ngoài ảnh thì bỏ qua.
+    Thử lại Video 1 với 30 điểm anh Đạt chấm: mắt nằm giữa khung (0,49-0,51) ở mọi ảnh, dựng 22 giây
+  - Dò lại hỏng thì báo ⚠ ngay dưới khung xem trước, không im lặng
+  - Bấm dựng lại cùng một video khi nó còn trong hàng chờ: thay bản cũ, không dựng hai lần
+  - Máy anh Đạt: đã cài Gói tăng tốc NVIDIA (thư mục goi-nvidia cạnh phần mềm; KHÔNG đưa vào bản đóng gói chung)
+
+1.8.4 · 26/12/2026
+  BeWe, timelapse khoá mắt: bớt giật ở đoạn "mất dấu (nội suy)"
+  - Mắt nhảy 1-2 ảnh sang cánh / đuôi rồi về lại: so với đường bay của ảnh hai bên, lệch quá 0,35 cỡ thân và lệch
+    hơn quãng chim bay được thì kéo về đường bay (chim bay nhanh thật thì không sửa)
+  - Khung con vật bung to / co nhỏ bất thường (máy nhận cả mảng cỏ, gần cả ảnh) thì bỏ, nội suy từ ảnh bên cạnh
+  - Đo trên 14 video (1.151 ảnh): độ giật khung trung bình giảm 29% (Video 12: 2,62 -> 0,92; Video 14: 1,74 -> 0,87;
+    Video 2: 2,19 -> 1,11). Chỗ còn nhảy lớn là chim đổi chỗ thật giữa hai ảnh (cách nhau lâu) hoặc bám sang con
+    khác: dùng 🎯 Sửa điểm mắt
+
+1.8.3 · 26/12/2026
+  BeWe, xem trước / cửa sổ Duyệt các video
+  - Nút |◀ ảnh trước và ▶| ảnh tiếp theo cạnh thanh chạy (giữ nút là tua liên tục), khỏi phải kéo thanh
+  - Phím ← → sang ảnh trước / sau, phím cách (Space) chạy thử / dừng
+
+1.8.2 · 26/12/2026
+  BeWe, cửa sổ Duyệt các video
+  - Sửa điểm mắt: bấm vào mắt con chim thật là KHUNG ĐI THEO NGAY ở ảnh đó, không phải bấm thêm "Dò lại";
+    ngừng bấm 0,7 giây thì máy tự dò lại cả video (đang dò mà chấm thêm thì dò xong dò lại lần nữa)
+  - Dò lại xong vẫn ở chế độ sửa điểm mắt, vẫn xem cả ảnh gốc, vẫn đứng ở ảnh đang xem
+
+1.8.1 · 26/12/2026
+  BeWe, cửa sổ Duyệt các video
+  - 🎯 Sửa điểm mắt: máy bám nhầm (bóng con chim dưới nước, con khác bay ngang) thì bật nút, kéo tới ảnh bị nhầm,
+    bấm vào mắt con chim thật (chấm xanh lá), chấm vài ảnh rồi "↻ Dò lại theo điểm đã chấm". Cỡ khung đã chỉnh vẫn giữ.
+    Điểm chấm dùng chung với Dò thử, lúc dựng và lần mở sau; ảnh đã chấm không bị tự bỏ vì out nét
+  - Nhận diện: tới ảnh có điểm chấm thì ép chọn đúng con chứa điểm đó; khi chưa chấm, con nằm ngay dưới một con
+    cùng cỡ (bóng dưới nước) không được chọn làm con chính
+  - Thanh chặn đầu / cuối: "⟦ Đặt đầu ở ảnh này", "Đặt cuối ở ảnh này ⟧", "Bỏ chặn"; vạch xanh dưới thanh chạy là
+    đoạn sẽ xuất. Chạy thử chỉ trong đoạn, ước tính thời gian tính theo đoạn đã chặn, tên file theo ảnh đầu/cuối mới
+  - Dò ngầm trước: mở cửa sổ duyệt là dò luôn 3 video kế tiếp (lần lượt từng video, không làm nặng máy), bấm tới là
+    duyệt được ngay. Giữ sẵn 4 video cho nhẹ RAM
+
+1.8.0 · 26/12/2026
+  BeWe
+  - Xếp video theo độ nét: đo nét xong, video nét lên trên (xem trước, dựng trước), video out nhiều xuống dưới,
+    ghi rõ tỉ lệ out (vd "out nét 69%"). Tick video out nhiều thì hỏi: Dựng cả / Bỏ các video out nhiều / Hủy
+  - Tự bỏ ảnh out nét / mất con vật khỏi video (chỉ khi còn lại ít nhất một nửa và 12 ảnh)
+  - Cân sáng giữa các ảnh (chống nhấp nháy): kéo độ sáng từng kênh về đường cong mượt của các ảnh bên cạnh, ±20%
+  - Báo chim sát mép ảnh gốc: xem trước ghi "Có X ảnh mắt lệch tâm vì con vật sát mép ảnh gốc"
+  - Hàng chờ dựng nền: đang dựng vẫn duyệt thêm video được, video mới vào hàng chờ; tắt phần mềm giữa chừng thì
+    lần mở sau hỏi "Dựng tiếp"; bấm Dừng thì bỏ cả hàng chờ
+  - Báo trước thời gian dựng (cửa sổ duyệt, khi bấm Tạo timelapse), học theo tốc độ thật của từng máy
+  - Chèn khung giữa (thử nghiệm, mặc định tắt): mô hình RIFE 4.9 (MIT) chạy trên card, ~90 ms/khung 1080p;
+    ảnh cách xa nhau có thể nhoè cánh
+  - Gói tăng tốc NVIDIA (tải riêng): đặt thư mục goi-nvidia cạnh phần mềm là BePro dùng CUDA. Nhận diện con vật
+    nhanh gấp ~8 lần, khử nhiễu AI BeSe chạy CUDA cho kết quả như CPU. BeWe ghi trạng thái + nút hướng dẫn.
+    Công cụ đóng gói: tools/tao_goi_nvidia.py
+    Gói là TUỲ CHỌN, khách muốn mới tải. BePro hỏi driver xem đời card + phiên bản driver trước khi nạp:
+    card từ GTX 900 trở lên + driver hỗ trợ CUDA 12 mới dùng gói; card cũ / driver cũ thì tự bỏ qua gói, chạy như
+    bản thường (card AMD, Intel, NVIDIA đời cũ vẫn dùng DirectML đi kèm). Card cũ không hiện gợi ý tải gói.
+  - Video luôn xuất chất lượng cao nhất (không có tuỳ chọn file nhẹ, theo ý anh Đạt)
+
+1.7.8 · 26/12/2026
+  BeWe · nhanh hơn ~2,5 lần, nét hơn, tự tận dụng máy
+  - Bản ngang 4K: khử nhiễu ở ĐÚNG CỠ vùng cắt rồi mới phóng (trước khử ở 1080 rồi phóng lên 4K nên lông bị bết).
+    Độ nét đo được tăng từ 5,1 lên 8,4
+  - Tự đo độ nhiễu của cả loạt (5 ảnh rải đều, chỉ lấy vùng phẳng, không tính vân cỏ / mặt nước): ảnh sạch chỉ lọc
+    nhẹ (rất nhanh), ảnh nhiễu mới khử kỹ; một mức cho cả video nên hình không nhấp nháy
+  - Khử nhiễu kỹ chạy trên kênh sáng, kênh màu làm mịn nhẹ: nhanh gấp đôi, nhiễu còn lại thấp hơn
+  - Nhận diện con vật, tìm mắt chim, đọc ảnh nhỏ chạy song song theo số nhân CPU
+  - Dựng video chạy ở mức ưu tiên dưới bình thường: dùng hết máy khi rảnh, người dùng làm việc khác vẫn mượt
+  - Tự dò bộ mã hoá video trên card (NVIDIA NVENC, Intel Quick Sync, AMD AMF, Mac VideoToolbox); máy dưới 12 nhân
+    CPU thì mã hoá trên card để CPU dành cho khử nhiễu
+  - Nhận diện con vật tự dùng CUDA nếu máy có gói NVIDIA (onnxruntime-gpu): 23 ms/ảnh so với 145 ms trên CPU
+  - Đo trên thư mục 1.151 ảnh (RTX 3070, 24 nhân): Video 1 (46 ảnh) 63 giây -> 24 giây;
+    giả lập máy 4 nhân: 40 giây
+
+1.7.7 · 26/12/2026
+  BeWe · khung video timelapse thoáng hơn, hết mờ do cắt quá chặt
+  - Khung tự đề xuất rộng hơn: con vật chiếm khoảng 1/6 bề ngang khung (trước 1/4,5), đo cỡ con vật bằng khung
+    nhận diện D-FINE (trước đo vùng nét nên hay nhỏ hơn thật)
+  - Giới hạn phóng to theo độ phân giải ảnh gốc: bản ngang 4K phóng tối đa 2 lần, bản dọc tối đa 1,25 lần.
+    Khung không bao giờ nhỏ hơn mức đó, kể cả khi tự zoom vào lúc con vật sát mép
+    (thử trên ảnh 4608 px: trước có video phải phóng 11 lần, nay tối đa 2 lần)
+  - Bớt tự zoom vào khi con vật sát mép (tối đa còn 80% khung, trước 60%); khung co giãn theo cỡ con vật
+    trong khoảng 0,75–1,35 (trước 0,5–2)
+  - Cửa sổ xem trước: thanh cỡ khung không kéo nhỏ hơn mức gây mờ; dòng thông tin ghi độ phóng to khi xuất
+    của bản ngang và bản dọc
+
+1.7.6 · 26/12/2026
+  BeWe
+  - Cửa sổ "Duyệt các video" (bấm ▶ Tạo các video đã chọn): bên trái danh sách các video, mỗi dòng một ô tích
+    "Duyệt" ✓; bấm vào dòng nào thì bên phải hiện xem trước video đó (chạy thử, bản ngang / dọc, cỡ khung,
+    giữ cỡ khung cố định). Mỗi video nhớ cỡ khung riêng khi chuyển qua lại.
+    Nút "✓ Duyệt video này" (tích rồi sang video chưa duyệt kế tiếp), "Dựng các video đã duyệt",
+    "▶ Duyệt và dựng ngay". Còn video chưa tích thì hỏi: "Còn X video chưa duyệt… dựng ngay không?"
+    Thay cho cách duyệt lần lượt từng cửa sổ của bản 1.7.5
+  - Quy ước số phiên bản: số cuối chạy 0–9, sau x.y.9 là x.(y+1).0
+
+1.7.5 · 26/12/2026
+  BeWe
+  - Ô tích ở danh sách Video có dấu ✓ trắng trên nền xanh khi đã chọn (ô trống là chưa chọn), kèm chữ "Chọn"
+  - Bấm "▶ Tạo các video đã chọn": BeWe duyệt lần lượt từng video trước khi dựng. Mỗi video mở cửa sổ Xem trước
+    (chạy thử, bản ngang / dọc, kéo cỡ khung, giữ cỡ khung cố định). Nút: "Duyệt, sang video tiếp",
+    "Bỏ video này", "Dùng khung này cho các video còn lại", "Hủy tất cả". Duyệt xong mới dựng cả loạt,
+    mỗi video dùng đúng cỡ khung đã duyệt cho nó
+
+1.7.4 · 26/12/2026
+  BeWe
+  - Danh sách Video 1, 2, 3…: mỗi video một dòng riêng, ô tích to rõ ở đầu dòng (xanh khi đã tích). Tích / bỏ chỉ
+    đúng video đó; bấm vào chữ của dòng thì mở đoạn ảnh ra xem, dòng đang mở được tô sáng.
+    Cảnh báo out nét hiện thành dòng màu cam ngay dưới tên video
+  BeWe, BeSe, BeLe, BePro (dùng chung)
+  - Đọc ảnh nhỏ (dải ảnh, dò mắt, đo nét) bằng OpenCV, thu nhỏ ngay lúc giải nén JPG: nhanh hơn khoảng 30%,
+    kết quả y hệt (đã so cả ảnh dọc, ảnh có ghi chiều xoay)
+
+1.7.3 · 26/12/2026
+  BeWe · video timelapse
+  - Tách thành nhiều video: đổ cả thư mục vài nghìn ảnh chưa lọc vào, BeWe đọc giờ chụp (EXIF, không giải mã ảnh:
+    khoảng 2.000 ảnh / 9 giây), tự tìm các đoạn chụp liên tục và liệt kê Video 1, 2, 3… (tên ảnh đầu → cuối, số ảnh,
+    độ dài video). Tick video nào làm, bấm một dòng để xem / dò / xem trước đúng đoạn đó.
+    Nút "▶ Tạo các video đã chọn" dựng lần lượt, mỗi video tự tìm mắt con vật. Từ 60 ảnh trở lên BeWe tự tìm đoạn
+  - Chỉnh được: số ảnh tối thiểu mỗi video (mặc định 24) và thời gian nghỉ chụp để sang đoạn mới (mặc định Tự động)
+  - Loạt quá 600 ảnh: chỉ đọc sẵn ảnh của đoạn đang chọn, không đọc cả nghìn ảnh vào RAM
+  - Tiếng màn trập luôn mở ở Tiếng màn trập 1. Lăn bánh xe chuột trên các ô chọn không đổi lựa chọn nữa
+    (chỉ cuộn bảng), muốn đổi thì bấm vào ô cho xổ danh sách rồi chọn
+  - Màn chào khi mở BeWe giới thiệu 3 tính năng mới và lưu ý: nạp ảnh JPG thì chạy mượt hơn RAW
+  - Cảnh báo chuỗi nhiều ảnh out nét: sau khi tìm đoạn, BeWe đo độ nét CON VẬT (không đo nền) ở từng ảnh, mỗi dòng
+    Video ghi số ảnh out nét; chuỗi từ 20% ảnh out nét / mất con vật hiện ⚠ màu cam "video có thể không đẹp".
+    Bấm dòng, Dò thử cũng báo; Tạo timelapse / Tạo các video đã chọn hỏi lại trước khi dựng
+
+1.7.2 · 26/12/2026
+  BeWe · video timelapse
+  - Nút "👁 Xem trước khung video": chạy thử khung cắt trên cả loạt ảnh trước khi xuất, xem bản ngang 16:9 hoặc
+    bản dọc 9:16, bấm ▶ chạy theo nhịp ảnh / giây đã chọn, kéo thanh để xem từng ảnh. Xem được cả ảnh gốc kèm
+    khung cắt màu vàng. Kéo cỡ khung là thấy ngay; bấm "Dùng khung này" là áp vào lúc dựng video
+  - Ô mới "Giữ cỡ khung cố định": con vật sát mép ảnh thì khung không tự zoom vào nữa, chỉ trượt theo,
+    hình thoáng hơn (mắt có lúc lệch tâm một chút)
+  - Xem trước và dựng video dùng chung một cách tính khung: xem thế nào, video ra đúng thế ấy
+
+1.7.1 · 25/12/2026
+  Cả bộ · chuẩn bị bản Mac
+  - AI chạy GPU (DirectML trên Windows, CoreML trên Mac) có lưới an toàn: GPU báo lỗi giữa chừng thì tự chuyển
+    sang CPU và làm tiếp, không hỏng việc đang làm. Ép chạy CPU: đặt biến môi trường BEPRO_CPU=1
+  - Mac: thả ảnh / video / thư mục lên biểu tượng ở Dock hoặc "Mở bằng" trong Finder là mở luôn (cả 6 phần mềm)
+  - BeLe, BeVe: nhận file thả lên biểu tượng phần mềm (trước đây chỉ thả vào cửa sổ)
+  - Đổi ngôn ngữ ở bản đóng gói: mở lại đúng chương trình (không còn truyền nhầm đường dẫn)
+  - Bản Mac chạy từ mã nguồn: mac/Cai dat BePro.command tự cài thư viện và tạo 6 app trong ~/Applications;
+    gói zip bằng tools/dong_goi_ma_nguon_mac.py
+
+1.7.0 · 25/12/2026
+  Cả bộ (BePro, BeSe, BeMe, BeWe, BeLe, BeVe)
+  - 10 ngôn ngữ: Tiếng Việt, English, 中文, 日本語, 한국어, ไทย, Indonesia, Español, Français, Deutsch.
+    Ô chọn 🌐 ở góc trên trang chào / trang chủ BePro; đổi xong phần mềm tự mở lại
+  - Phông chữ tự chọn theo ngôn ngữ và hệ máy (chữ Trung, Nhật, Hàn, Thái hiển thị đúng trên Windows và Mac)
+  - Mã chạy được trên macOS: mở file / thư mục bằng Finder, tiếng màn trập bằng afplay, ffmpeg cho Mac,
+    AI chạy CoreML trên chip Apple (Windows vẫn DirectML), cài đặt và lịch sử lưu ở ~/Library/Application Support/BePro
+  - Mỗi phần mềm có gói riêng cho Windows (tools/dong_goi.py: thêm BeLe, BeVe, BeMe)
+    và kịch bản làm bản Mac .app + .dmg (tools/dong_goi_mac.py, chạy trên máy Mac)
+  - Hướng dẫn cài đặt Windows + Mac cho từng phần mềm (thư mục huong-dan-cai-dat, có bản tiếng Anh)
+  BeSe
+  - Tên preset có sẵn và chú thích nút hiển thị theo ngôn ngữ đang chọn; preset tự lưu nằm riêng
+
+1.6.0 · 25/12/2026
+  BeVe
+  - Làm đẹp người trong video: Làm mịn da (giữ nét mắt, môi, răng), Sáng da, Kéo dài chân
+    (AI dò mặt và dáng người từng khung, làm mượt theo thời gian nên không rung; giữ nguyên khung hình)
+  - Gõ được yêu cầu "mịn da", "sáng da", "kéo dài chân"
+  - Chống rung: thu cỡ trước khi chống rung (4K xuất Full HD nhanh hơn nhiều), phóng mép thích ứng
+  BeLe
+  - Bầu trời: tự dò trời; Trời xanh sâu hơn (trời hoàng hôn thì đậm màu), Mây nổi khối, Trời sáng / tối
+  - Khử nhiễu AI + Tái tạo chi tiết (SCUNet chạy trên máy)
+  - Ghép phơi sáng HDR: chọn 2–9 tấm bù trừ sáng, tự căn khớp rồi ghép
+  BeMe
+  - Xuất ảnh nộp online: mỗi ảnh một file JPG sRGB, chọn cạnh dài (2000–3840 px) và dung lượng tối đa,
+    tên file theo số thứ tự + tên bộ ảnh
+
+1.5.4 · 24/12/2026
+  BeWe
+  - Tìm mắt chim bằng AI chạy được cả với ảnh RAW (trước đây chỉ JPG)
+  - Bản phát hành đầu tiên trên web: luuthanhdat.org/#phan-mem
+
+1.5.3 · 24/12/2026
+  BeWe
+  - Nhịp ảnh mặc định 12 ảnh / giây, ghi "(đề xuất)"; trỏ chuột: thông số cho thước phim đẹp, mượt nhất
+
+1.5.2 · 24/12/2026
+  BeWe
+  - Logo và thông số máy ảnh không còn đè nhau: cùng ở dưới (hoặc cùng ở trên) thì đặt cạnh nhau,
+    logo phía góc, chữ phía trong; khung dọc hẹp thì chữ tự thu nhỏ cho vừa
+
+1.5.1 · 24/12/2026
+  BeWe
+  - Logo và thông số máy ảnh hiện ngay trên ảnh đang xem (chế độ Video timelapse) để căn chỉnh
+  - Logo: chọn vị trí (6 chỗ), cỡ, độ rõ (độ mờ)
+  - Thông số máy ảnh: máy tự đọc vào một ô để duyệt; sửa / xoá / thêm dòng tuỳ ý, nút "Tự đọc lại từ ảnh";
+    chọn vị trí, cỡ chữ, độ rõ
+
+1.5.0 · 24/12/2026
+  BeWe
+  - Chọn tiếng màn trập (10 kiểu), có nút nghe thử theo nhịp ảnh / giây
+  - Chèn logo (PNG), chọn góc và cỡ
+  - Hiện thông số máy ảnh + ống kính đọc từ từng ảnh (máy, ống kính, tiêu cự, khẩu, tốc, ISO)
+
+1.4.0 · 24/12/2026
+  BeWe
+  - Zoom vào / ra chậm và đều khi mắt con vật sát mép ảnh, mắt luôn giữ giữa khung
+  - Khung to nhỏ theo cỡ con vật (đã làm mượt), làm mượt nhẹ đường mắt cho bớt rung
+  - Tên video có số ảnh / giây: ..._ngang4K_12fps.mp4, ..._doc_12fps.mp4
+  - Tự mở lại lần trước: ảnh, chế độ, thông số, cỡ khung, điểm mắt đã chấm
+  - Ô báo kết quả dò: đã dò được bao nhiêu / tổng ảnh, còn bao nhiêu ảnh cần chấm tay
+
+1.3.0 · 24/12/2026
+  BeWe
+  - Nhận diện con vật bằng AI (D-FINE) trước khi khoá mắt: mắt chỉ được tìm trong con vật
+  - Tìm mắt chim bằng AI (eye-pose): không cần chấm, ~9/10 ảnh trúng mắt
+  - Nút ✦ BeWe: tự chỉnh và đồng bộ thông số cho cả loạt ảnh
+
+1.2.0 · 24/12/2026
+  BeSe
+  - Làm mịn da mới: mịn đều, giữ chân lông, không loang lổ
+  - Chọn nơi lưu ảnh xuất; không còn ghi file lạ vào thư mục ảnh
+  BeWe
+  - Tự dò điểm mắt, khách chỉ sửa chỗ lệch; chấm mắt ảnh đầu là bám theo cả loạt
+  - Dựng timelapse nhanh hơn, có thời gian còn lại; nút Dừng dừng ngay
+  - Xong video tự mở thư mục chứa video
+
+1.1.0 · 12/2026
+  - BeWe chia hai chế độ: Làm ảnh / Video timelapse (khoá mắt vào tâm, khử nhiễu)
+  - Thanh tiến trình khi nạp ảnh, chọn nhiều ảnh (Ctrl / Shift, Ctrl+A), cỡ khung đề xuất
+  - Dòng góp ý kèm email ở mọi phần mềm; kèm sẵn ffmpeg
+
+1.0.0 · 12/2026
+  - Bản đầu tiên: BeSe sửa ảnh chân dung AI offline, trang chủ BePro điều hướng các phần mềm con

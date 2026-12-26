@@ -1,0 +1,99 @@
+BeSe 1.0 · ĐIỀU KHOẢN SỬ DỤNG VÀ QUYỀN RIÊNG TƯ
+Phát triển bởi Lưu Thành Đạt · luuthanhdat.org
+================================================================================
+
+1. QUYỀN SỬ DỤNG
+- BeSe 1.0 là bản dùng thử, phát miễn phí. Bạn được cài và dùng BeSe trên máy
+  của mình cho việc cá nhân lẫn công việc chụp ảnh.
+- Mã nguồn bộ BePro (BeSe, BeWe, BeVe, BeLe, BeMe) mở theo giấy phép GNU
+  AGPL-3.0: bạn được xem, sửa và phát hành lại, với điều kiện bản phát hành lại
+  cũng mở mã nguồn theo AGPL-3.0 và giữ tên tác giả. Mã nguồn:
+  github.com (tìm "BePro Lưu Thành Đạt") · luuthanhdat.org.
+- Tên và logo BePro, BeSe, BeWe, BeVe, BeLe, BeMe không thuộc giấy phép trên
+  (điều 7e AGPL-3.0): bản đã sửa đổi phát hành lại phải đổi tên và logo.
+- Các thư viện và mô hình mã nguồn mở đi kèm giữ nguyên giấy phép riêng của
+  chúng (xem THIRD-PARTY-NOTICES.txt); vài mô hình chỉ cho phép dùng phi
+  thương mại.
+- Ảnh bạn sửa bằng BeSe thuộc về bạn. BeSe không đóng dấu hay đòi quyền gì
+  trên ảnh của bạn.
+
+2. QUYỀN RIÊNG TƯ
+- BeSe xử lý mọi ảnh ngay trên máy của bạn, kể cả các tính năng AI (tìm khuôn
+  mặt, làm da, tách nền, khử nhiễu, lọc ảnh).
+- BeSe không gửi ảnh, khuôn mặt hay bất kỳ dữ liệu nào ra internet; không có
+  tài khoản, không thu thập thông tin cá nhân, không theo dõi cách bạn dùng,
+  không có quảng cáo.
+- BeSe chỉ lưu trên máy bạn: cài đặt (beme_config.json), nhật ký lỗi
+  (beme_log.txt), preset và bộ màu bạn tự tạo. Bạn có thể xóa các file này bất
+  cứ lúc nào; gỡ BeSe chỉ cần xóa thư mục BeSe.
+- Ảnh gốc không bao giờ bị sửa hay ghi đè; ảnh xuất nằm trong thư mục con
+  "BeSe" hoặc nơi bạn chọn.
+
+3. DÙNG AI CÓ TRÁCH NHIỆM
+Bạn tự chịu trách nhiệm về ảnh mình tạo ra. KHÔNG dùng BeSe để:
+- làm giả, ghép mặt hay sửa ảnh người khác nhằm mạo danh, lừa đảo, bôi nhọ,
+  xúc phạm danh dự hoặc gây thiệt hại cho họ;
+- tạo hay sửa ảnh đồi trụy, ảnh xâm hại trẻ em, ảnh bạo lực hay nội dung bị
+  pháp luật cấm;
+- sửa ảnh của người khác mà không được họ đồng ý, khi việc đó xâm phạm quyền
+  hình ảnh của họ (Điều 32 Bộ luật Dân sự).
+Các tính năng như "Mở mắt" (ghép mắt từ ảnh khác của cùng người), nắn mặt,
+nắn dáng chỉ dùng để chỉnh ảnh chân dung của chính khách hàng / người mẫu đã
+đồng ý chụp.
+
+4. KHÔNG BẢO HÀNH
+BeSe được cung cấp "nguyên trạng" để dùng thử. Tác giả không chịu trách nhiệm
+về mất mát dữ liệu hay thiệt hại phát sinh khi dùng phần mềm. Hãy luôn giữ bản
+sao ảnh gốc.
+
+5. LIÊN HỆ
+Góp ý, báo lỗi: Lưu Thành Đạt · luuthanhdat.org
+
+
+================================================================================
+BeSe 1.0 · TERMS OF USE AND PRIVACY
+Developed by Lưu Thành Đạt · luuthanhdat.org
+================================================================================
+
+1. LICENCE
+- BeSe 1.0 is a free trial release. You may install and use it on your own
+  computer for personal and professional photography work.
+- The BePro source code (BeSe, BeWe, BeVe, BeLe, BeMe) is released under the
+  GNU AGPL-3.0: you may read, modify and redistribute it, provided your release
+  is also open source under AGPL-3.0 and keeps the author's name.
+  Source: github.com (search "BePro Luu Thanh Dat") · luuthanhdat.org.
+- The names and logos BePro, BeSe, BeWe, BeVe, BeLe and BeMe are not licensed
+  (AGPL-3.0 section 7e): modified versions must use a different name and logo.
+- The bundled open-source libraries and models keep their own licences (see
+  THIRD-PARTY-NOTICES.txt); some models are for non-commercial use only.
+- Photos you edit with BeSe belong to you. BeSe claims no rights over them.
+
+2. PRIVACY
+- BeSe processes every photo on your computer, including all AI features
+  (face detection, skin retouching, background masking, denoise, culling).
+- BeSe never sends photos, faces or any other data to the internet. There is
+  no account, no personal data collection, no usage tracking and no ads.
+- BeSe only stores on your computer: settings (beme_config.json), an error log
+  (beme_log.txt), and the presets and looks you create. You can delete them at
+  any time; to uninstall, delete the BeSe folder.
+- Originals are never modified or overwritten; exports go to a "BeSe"
+  subfolder or the folder you choose.
+
+3. RESPONSIBLE USE OF AI
+You are responsible for the images you create. Do NOT use BeSe to:
+- fake, face-swap or alter photos of other people to impersonate, defraud,
+  defame or harm them;
+- create or edit pornographic images, child sexual abuse material, violent or
+  otherwise illegal content;
+- edit other people's photos without their consent where this infringes
+  their image rights.
+Features such as "Open eyes" (eyes from another photo of the same person),
+face and body shaping are meant only for retouching portraits of clients /
+models who agreed to be photographed.
+
+4. NO WARRANTY
+BeSe is provided "as is" for trial use. The author is not liable for data loss
+or damage arising from its use. Always keep copies of your original photos.
+
+5. CONTACT
+Feedback and bug reports: Lưu Thành Đạt · luuthanhdat.org

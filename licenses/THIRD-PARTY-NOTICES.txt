@@ -1,0 +1,93 @@
+BeSe 1.0 · PHẦN MỀM VÀ MÔ HÌNH BÊN THỨ BA / THIRD-PARTY SOFTWARE AND MODELS
+================================================================================
+
+BeSe do Lưu Thành Đạt phát triển. Mã nguồn của BeSe là mã tự viết.
+BeSe dùng các thư viện và mô hình AI mã nguồn mở dưới đây, theo đúng giấy phép
+của từng thành phần. Toàn văn giấy phép nằm trong thư mục "texts" và "packages"
+cạnh file này.
+
+BeSe is developed by Lưu Thành Đạt. BeSe's own code is original work.
+BeSe uses the open-source libraries and AI models below under their own
+licences. Full licence texts are in the "texts" and "packages" folders next
+to this file.
+
+
+1. THƯ VIỆN / LIBRARIES
+--------------------------------------------------------------------------------
+Thành phần / Component        Phiên bản  Giấy phép / Licence            Nguồn / Source
+Python                        3.12.10    PSF License 2.0                https://www.python.org
+Qt for Python (PySide6,       6.12.1     LGPL-3.0                       https://code.qt.io/cgit/pyside/pyside-setup.git
+  Shiboken6) và Qt 6                                                    https://code.qt.io  (Qt source)
+OpenCV (opencv-python-headless) 5.1.0    Apache-2.0 (+ bên thứ ba,      https://github.com/opencv/opencv-python
+                                          xem packages/opencv)
+ONNX Runtime (DirectML)       1.24.4     MIT                            https://github.com/microsoft/onnxruntime
+NumPy                         2.5.5      BSD-3-Clause (+ MIT, Zlib…)    https://github.com/numpy/numpy
+Pillow                        13.0.0     MIT-CMU (HPND)                 https://github.com/python-pillow/Pillow
+rawpy                         0.28.0     MIT                            https://github.com/letmaik/rawpy
+LibRaw                        0.22.2     LGPL-2.1 hoặc/or CDDL-1.0      https://github.com/LibRaw/LibRaw
+pi-heif                       1.4.0      BSD-3-Clause                   https://github.com/bigcat88/pillow_heif
+libheif                       1.23.0     LGPL-3.0                       https://github.com/strukturag/libheif
+libde265                      1.1.1      LGPL-3.0                       https://github.com/strukturag/libde265
+FlatBuffers                   26.12.11   Apache-2.0                     https://github.com/google/flatbuffers
+Protocol Buffers              7.37.1     BSD-3-Clause                   https://github.com/protocolbuffers/protobuf
+packaging                     26.4       Apache-2.0 hoặc/or BSD-2       https://github.com/pypa/packaging
+Microsoft Visual C++ Runtime  14.x       Microsoft redistributable      https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+Về các thư viện LGPL (Qt/PySide6, LibRaw, libheif, libde265):
+  BeSe chỉ liên kết động với các thư viện này; chúng nằm thành file riêng
+  (.dll / .pyd) trong thư mục runtime. Bạn có quyền thay chúng bằng bản khác
+  tương thích, kể cả bản tự sửa và tự biên dịch. Mã nguồn của từng thư viện
+  có ở địa chỉ ghi trên; nếu cần, liên hệ tác giả BeSe để được cung cấp.
+About the LGPL libraries (Qt/PySide6, LibRaw, libheif, libde265):
+  BeSe links to them dynamically only; they are separate files (.dll / .pyd)
+  in the runtime folder. You may replace them with compatible versions,
+  including ones you modify and build yourself. Their source code is at the
+  addresses above; the author of BeSe can also provide it on request.
+
+
+2. MÔ HÌNH AI / AI MODELS  (thư mục / folder app\models)
+--------------------------------------------------------------------------------
+scunet-color-real-384.onnx     SCUNet (Kai Zhang và cộng sự / et al.)        Apache-2.0
+  Khử nhiễu AI / AI denoise    https://github.com/cszn/SCUNet
+birefnet-lite.onnx             BiRefNet (Peng Zheng và cộng sự / et al.)     MIT
+  Tách nền / background mask   https://github.com/ZhengPeng7/BiRefNet
+face_detection_yunet_2023mar.onnx  YuNet (OpenCV Zoo)                        MIT
+  Tìm khuôn mặt / face detect  https://github.com/opencv/opencv_zoo
+rtmpose-m_body7_256x192.onnx   RTMPose (OpenMMLab, MMPose)                   Apache-2.0
+  Điểm khớp cơ thể / body pose https://github.com/open-mmlab/mmpose
+dfine_m_obj2coco.onnx          D-FINE (Peng Yansong và cộng sự / et al.)     Apache-2.0
+  Nhận diện con vật (BeWe)     https://github.com/Peterande/D-FINE
+  / animal detection           bản ONNX / ONNX export: huggingface.co/onnx-community/dfine_m_obj2coco-ONNX
+rife49.onnx                    RIFE 4.9 (Huang Zhewei và cộng sự / et al.)   MIT
+  Chèn khung giữa (BeWe)       https://github.com/hzwer/Practical-RIFE
+  / frame interpolation        bản ONNX / ONNX export: huggingface.co/yuvraj108c/rife-onnx
+bird_eye_pose_v0.onnx          eye-pose-v0 (synthet), YOLO11n-pose (Ultralytics)  AGPL-3.0
+  Tìm mắt chim (BeWe)          https://huggingface.co/synthet/eye-pose-v0
+  / bird eye finder            Lưu ý: AGPL-3.0, học trên CUB-200-2011 (chỉ phi thương mại). Bản 1.0 phát
+                               miễn phí; bản thương mại sẽ gỡ hoặc thay mô hình này.
+                               Note: AGPL-3.0, trained on CUB-200-2011 (non-commercial). Free 1.0 release
+                               only; the commercial release will remove or replace this model.
+face_parsing_resnet34.onnx     face-parsing (Yakhyokhuja Valikhujaev)        MIT (mã / code)
+  Tách vùng mặt / face parsing https://github.com/yakhyo/face-parsing
+  Lưu ý: trọng số được huấn luyện trên bộ dữ liệu CelebAMask-HQ, vốn chỉ cho
+  phép dùng cho nghiên cứu phi thương mại. Bản BeSe 1.0 phát miễn phí để dùng
+  thử; bản thương mại sẽ thay mô hình này.
+  Note: these weights were trained on CelebAMask-HQ, which is licensed for
+  non-commercial research only. BeSe 1.0 is a free trial release; the
+  commercial release will replace this model.
+
+
+3. PHÔNG CHỮ / FONTS
+--------------------------------------------------------------------------------
+Montserrat (Julieta Ulanovsky và cộng sự / et al.)   SIL Open Font License 1.1
+https://github.com/JulietaUla/Montserrat
+
+
+4. TOÀN VĂN GIẤY PHÉP / FULL LICENCE TEXTS
+--------------------------------------------------------------------------------
+texts\LGPL-3.0.txt, texts\GPL-3.0.txt (LGPL-3.0 dựa trên GPL-3.0 / builds on GPL-3.0),
+texts\LGPL-2.1.txt, texts\Apache-2.0.txt, texts\MIT.txt, texts\BSD-3-Clause.txt,
+texts\SCUNet-LICENSE.txt, texts\Montserrat-OFL.txt
+packages\<tên gói / package>\  : file giấy phép gốc của từng thư viện Python /
+                                 original licence files of each Python package.
+Giấy phép của Python: runtime\LICENSE.txt / Python's licence: runtime\LICENSE.txt

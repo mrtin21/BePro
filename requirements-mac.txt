@@ -1,0 +1,10 @@
+# BePro trên macOS 12+ (Apple Silicon M1–M4 hoặc Intel) · Python 3.12
+# Cùng phiên bản với bản Windows; khác duy nhất: onnxruntime thường (có CoreML cho chip Apple) thay cho bản DirectML.
+PySide6-Essentials==6.12.1
+numpy==2.5.5
+opencv-python-headless==5.1.0.95
+onnxruntime==1.24.4               # CoreMLExecutionProvider trên Apple Silicon, tự lùi về CPU
+Pillow==13.0.0
+pi-heif==1.4.0
+rawpy==0.28.0
+pyinstaller>=6.10                 # chỉ để đóng gói .app
