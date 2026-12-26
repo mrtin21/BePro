@@ -1,5 +1,9 @@
 BePro (BeSe, BeMe, BeWe, BeLe, BeVe) · NHẬT KÝ PHIÊN BẢN · phát triển bởi Lưu Thành Đạt
 
+1.9.5 · 26/12/2026
+  Cả bộ BePro
+  - Điều khoản sử dụng ghi đúng địa chỉ mã nguồn: https://github.com/mrtin21/BePro
+
 1.9.4 · 26/12/2026
   Cả bộ BePro
   - Mở mã nguồn theo giấy phép GNU AGPL-3.0 (đưa lên GitHub). Điều khoản sử dụng sửa cho khớp: được xem, sửa, phát

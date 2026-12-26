@@ -8,7 +8,7 @@ Phát triển bởi Lưu Thành Đạt · luuthanhdat.org
 - Mã nguồn bộ BePro (BeSe, BeWe, BeVe, BeLe, BeMe) mở theo giấy phép GNU
   AGPL-3.0: bạn được xem, sửa và phát hành lại, với điều kiện bản phát hành lại
   cũng mở mã nguồn theo AGPL-3.0 và giữ tên tác giả. Mã nguồn:
-  github.com (tìm "BePro Lưu Thành Đạt") · luuthanhdat.org.
+  https://github.com/mrtin21/BePro · luuthanhdat.org.
 - Tên và logo BePro, BeSe, BeWe, BeVe, BeLe, BeMe không thuộc giấy phép trên
   (điều 7e AGPL-3.0): bản đã sửa đổi phát hành lại phải đổi tên và logo.
 - Các thư viện và mô hình mã nguồn mở đi kèm giữ nguyên giấy phép riêng của
@@ -61,7 +61,7 @@ Developed by Lưu Thành Đạt · luuthanhdat.org
 - The BePro source code (BeSe, BeWe, BeVe, BeLe, BeMe) is released under the
   GNU AGPL-3.0: you may read, modify and redistribute it, provided your release
   is also open source under AGPL-3.0 and keeps the author's name.
-  Source: github.com (search "BePro Luu Thanh Dat") · luuthanhdat.org.
+  Source: https://github.com/mrtin21/BePro · luuthanhdat.org.
 - The names and logos BePro, BeSe, BeWe, BeVe, BeLe and BeMe are not licensed
   (AGPL-3.0 section 7e): modified versions must use a different name and logo.
 - The bundled open-source libraries and models keep their own licences (see
