@@ -1,5 +1,12 @@
 BePro (BeSe, BeMe, BeWe, BeLe, BeVe) · NHẬT KÝ PHIÊN BẢN · phát triển bởi Lưu Thành Đạt
 
+1.9.4 · 26/12/2026
+  Cả bộ BePro
+  - Mở mã nguồn theo giấy phép GNU AGPL-3.0 (đưa lên GitHub). Điều khoản sử dụng sửa cho khớp: được xem, sửa, phát
+    hành lại nếu cũng mở mã theo AGPL-3.0 và giữ tên tác giả; tên và logo BePro / BeSe / BeWe / BeVe / BeLe / BeMe
+    không thuộc giấy phép (bản sửa đổi phải đổi tên); nhắc vài mô hình chỉ dùng phi thương mại
+  - tools/xuat_github.py: chép mã nguồn sạch sang kho GitHub (không kèm mô hình, ảnh mẫu, ghi chú nội bộ)
+
 1.9.3 · 26/12/2026
   BeVe, trò chuyện và tự làm
   - Ô "Gõ yêu cầu" thành khung trò chuyện: nói câu tự do (Enter để gửi), BeVe đọc hiểu, báo lại kế hoạch rồi tự
